@@ -20,6 +20,8 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 
+Create ground check so Mega Man jumps only once. Started animations.
+
 # Version 0.3
 
 Playable browser version: https://dl.dropboxusercontent.com/s/vxv939jkxjzv45c/MegaManCutmanV0.3.html
@@ -29,6 +31,8 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 
+Created a better animation system. Added the ability to choose jump length by holding down button.
+
 # Version 0.4
 
 Playable browser version: https://dl.dropboxusercontent.com/s/hnfe24u43z1o5ub/MegaManCutmanV0.4.html
@@ -37,3 +41,5 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 Enter - Shoot.
+
+Added the ability to shoot along with the animations with it.
