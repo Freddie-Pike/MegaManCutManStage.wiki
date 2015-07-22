@@ -8,7 +8,7 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 
-Created GameObject for Mega Man himself. Gave him an RigidBody2D and CircleCollider. Created an PlayerController script that allows Mega Man to move left and right, and to jump, albeit infinitely 
+Created GameObject for Mega Man himself. Gave him an RigidBody2D and CircleCollider. Created an PlayerController script that allows Mega Man to move left and right. Mega Man can jump, albeit infinitely. 
 
 # Version 0.2
 
