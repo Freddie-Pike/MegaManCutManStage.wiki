@@ -20,7 +20,7 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 
-Create ground check so Mega Man jumps only once. Started animations.
+Created ground check so Mega Man jumps only once. Started animations.
 
 # Version 0.3
 
