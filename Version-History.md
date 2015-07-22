@@ -20,7 +20,7 @@ Space - Jump.
 
 ## Version 0.3
 
-Playable browser version:https://dl.dropboxusercontent.com/s/vxv939jkxjzv45c/MegaManCutmanV0.3.html
+Playable browser version: https://dl.dropboxusercontent.com/s/vxv939jkxjzv45c/MegaManCutmanV0.3.html
 Controls:
 A - Move Left.
 D - Move Right.
@@ -28,7 +28,9 @@ Space - Jump.
 
 ## Version 0.4
 
-Playable browser version:
+Playable browser version: https://dl.dropboxusercontent.com/s/hnfe24u43z1o5ub/MegaManCutmanV0.4.html
+
 A - Move Left.
 D - Move Right.
 Space - Jump. 
+Enter - Shoot.
