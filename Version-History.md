@@ -31,7 +31,7 @@ A - Move Left.
 D - Move Right.
 Space - Jump. 
 
-Created a better animation system. Added the ability to choose jump length by holding down button.
+Created a better animation system. Added the ability to choose jump length by holding down jump button.
 
 # Version 0.4
 
