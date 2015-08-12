@@ -66,3 +66,13 @@ Enter/Mouse click - Shoot.
 
 Added more advanced ladders, a shooting limit, the first screen of the Cutman stage along with some more minor improvements and bug fixes.
 
+# Version 0.6.5
+
+Playable browser version: https://dl.dropboxusercontent.com/s/ip81dbmo4sw5tof/MegaManCutmanV0.6.5.html
+
+A/left arrow keys - Move Left.
+D/right arrow keys - Move Right.
+Space - Jump. 
+Enter/Mouse click - Shoot.
+
+Added the rest of the Cutman stage first screen with camera scrolling. Also fixed some shooting issues. 
